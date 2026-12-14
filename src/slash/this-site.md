@@ -84,6 +84,6 @@ I do not use <abbr title="Large Language Model">LLM</abbr> tools to write or cod
 <small>I try to run a clean website. View this page's [Website Carbon score](https://www.websitecarbon.com/website/nicksimson-com-this-site/).</small>
 
 <script src="https://neatstats.net/updoot.js" defer></script>
-<span class="updoot" data-emoji="⭐️"></span>
+<span class="updoot" data-emoji="🎁" data-key="⭐️"></span>
 
 &nbsp;

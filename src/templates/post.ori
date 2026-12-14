@@ -14,7 +14,7 @@
     ${ post/_body }
 
     <script src="https://neatstats.net/updoot.js" defer></script>
-    <span class="updoot" data-emoji="⭐️"></span>
+    <span class="updoot" data-emoji="🎁" data-key="⭐️"></span>
 
     <ul class="list-unstyled list-inline margin-top-xlarge">
 
