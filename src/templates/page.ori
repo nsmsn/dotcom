@@ -19,8 +19,8 @@
     <link rel="human-json" href="https://www.nicksimson.com/human.json" />
     <link rel="me" href="https://github.com/nsmsn" />
     <link rel="me" href="https://libre.fm/user/nsmsn" />
-    <link rel="me" href="https://social.lol/@nsmsn" />
-    <meta name="fediverse:creator" content="@nsmsn@social.lol" />
+    <link rel="me" href="https://social.lol/@nes" />
+    <meta name="fediverse:creator" content="@nes@social.lol" />
 
     ${ page/head ?? "" }
   </head>

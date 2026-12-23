@@ -22,7 +22,7 @@ Here are links to my other projects and profiles around the World Wide Web.
     <li><a href="https://letterboxd.com/nsmsn/">letterboxd</a></li>
     <li><a href="https://libre.fm/user/nsmsn">libre.fm</a></li>
     <li><a href="https://www.linkedin.com/in/nsmsn/">linkedin</a></li>
-    <li><a href="https://social.lol/@nsmsn">mastodon</a></li>
+    <li><a href="https://social.lol/@nes">mastodon</a></li>
     <li><a href="https://record.club/nsmsn">record club</a></li>
 </ul>
 
@@ -39,7 +39,7 @@ Here are links to my other projects and profiles around the World Wide Web.
 - [huffduffer](https://huffduffer.com/nsmsn)
 - [indieweb.org](https://indieweb.org/User:Nicksimson.com)
 - [ko-fi](https://ko-fi.com/nsmsn) <small>(buy me a ☕!)</small>
-- [omg.lol](https://nsmsn.co/)
+- [omg.lol](https://nsmsn.omg.lol/)
 - [status.lol](https://nsmsn.status.lol/)
 - [the storygraph](https://app.thestorygraph.com/profile/nsmsn)
 
