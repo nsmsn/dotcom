@@ -15,7 +15,7 @@ I learned this today from reading [Spencer Tweedy's blog](https://spencertweedy.
 
 R.E.M. was my favorite band when I was a teenager, and their music still brings me comfort all these years later. But I'm dying to know, how did Michael Stipe meet Dimwit in the first place, and commission this site from them? 
 
-Right now there are links to Instagram, YouTube, a photo of Michael Stipe, and a video and audio clip.The scarcity of other content on the index page was enough for me to give Michael Stipe my email address.
+Right now there are links to Instagram, YouTube, a photo of Michael Stipe, and a video and audio clip. The scarcity of other content on the index page was enough for me to give Michael Stipe my email address.
 
 The [Internet Archive](https://web.archive.org/) services are temporarily down right now, but the Wayback Machine has captured <code>michaelstipe.com</code> 424 times between November 1999 and December 2026.
 
