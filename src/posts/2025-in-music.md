@@ -6,6 +6,8 @@ tags:
   - Music
 ---
 
+<img src="/img/post-images/2025-album-art.jpg" alt="" width="800" height="600" loading="lazy">
+
 'Tis the season to look back at various data I kept track of for a full year, including music data. On Jan. 1 I got reports from scrobbling services [Last.fm](https://www.last.fm/user/nsmsn/listening-report/year/2025) and [Libre.fm](https://libre.fm/user/nsmsn/recap/2025), and I thought it'd be interesting to look at both. 
 
 I'll go alphabetical and start with Last.fm, which informs me I spent 42 days and 10 hours listening to music. Of the 1,764 artists I listened to, 65% were new artists. However, my number one most listend to artist was again Yo La Tengo, surprising noone. Last.fm recorded me listening to them 343 times, putting me in their top 0.46% of fans worldwide.
@@ -67,6 +69,7 @@ Here's some records I liked that came out in 2025, not ranked, but in the order 
 - <cite>Last Night I Heard the Dog Star Bark</cite> by Gwenifer Raymond <!--(Sept. 5)-->
 - <cite>Touch</cite> by Tortoise <!--(Sept. 9)-->
 - <cite>Bleeds</cite> by Wednesday <!--(Sept. 19)-->
+- <cite>Sametou Sawtan</cite> by SANAM <!--(Sept. 19)-->
 - <cite>Getting Killed</cite> by Geese <!--(Sept. 26)-->
 - <cite>Is It Now?</cite> by Automatic <!--(Sept. 26)-->
 - <cite>Michelangelo Dying</cite> by Cate Le Bon <!--(Sept. 26)-->
@@ -79,7 +82,7 @@ Here's some records I liked that came out in 2025, not ranked, but in the order 
 - <cite>Rebuilding</cite> by Jake Xerxes Fussell & James Elkington <!--(Nov. 14)--> 
 - <cite>Balloon Balloon Balloon</cite> by Sharp Pins <!--(Nov. 21)-->
 
-It's too early for me to pick favorites, and that is the relationship I have with recorded music. My top five albums currently are all more than twenty years old at this point. There may be releases I forgot to put here, as well as some I slept on, so I reserve the right to edit this list as needed in the coming weeks.
+It's too early for me to pick favorites, and that is the relationship I have with recorded music. My all-time top five albums currently are all more than twenty years old at this point. There may be releases I forgot to put here, as well as some I slept on, so I reserve the right to edit this list as needed in the coming weeks.
 
 Then there's the matter of live music. Because I have a little kid, I do not get out to see much live music these days. But I'd like to get out to at least one show in 2026. Ratboys is playing here in March.
 
